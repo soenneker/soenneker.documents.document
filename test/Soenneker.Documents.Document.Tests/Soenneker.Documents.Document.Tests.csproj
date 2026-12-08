@@ -8,12 +8,12 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.Adapt" Version="11.0.116">
+        <PackageReference Include="Soenneker.Gen.Adapt" Version="11.0.117">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Soenneker.Utils.String" Version="11.0.3360" />
-        <PackageReference Include="Soenneker.Tests.Unit" Version="11.0.1476" />
+        <PackageReference Include="Soenneker.Utils.String" Version="11.0.3361" />
+        <PackageReference Include="Soenneker.Tests.Unit" Version="11.0.1477" />
         <PackageReference Include="TUnit" Version="1.90.6" />
     </ItemGroup>
 
