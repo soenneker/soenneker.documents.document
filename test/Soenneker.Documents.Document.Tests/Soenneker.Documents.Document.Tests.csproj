@@ -12,9 +12,9 @@
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Soenneker.Utils.String" Version="11.0.3393" />
+        <PackageReference Include="Soenneker.Utils.String" Version="11.0.3394" />
         <PackageReference Include="Soenneker.Tests.Unit" Version="11.0.1504" />
-        <PackageReference Include="TUnit" Version="1.94.0" />
+        <PackageReference Include="TUnit" Version="1.94.1" />
     </ItemGroup>
 
     <ItemGroup>
