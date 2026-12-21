@@ -7,6 +7,17 @@ namespace Soenneker.Documents.Document.Tests;
 public class DocumentTests : UnitTest
 {
     [Test]
+    public void Repeated_parts_share_storage_and_preserve_the_original_id()
+    {
+        var doc = new TestDocument { Id = "tenant:tenant" };
+        doc.Id.Should().Be("tenant:tenant");
+        doc.PartitionKey.Should().BeSameAs(doc.DocumentId);
+        doc.Id = "tenant:other";
+        doc.PartitionKey.Should().Be("tenant");
+        doc.DocumentId.Should().Be("other");
+    }
+
+    [Test]
     public void Id_assembly_with_combined_partitionKey_should_give_correct_result()
     {
         var guid1 = Faker.Random.Guid().ToString();

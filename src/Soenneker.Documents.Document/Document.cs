@@ -75,7 +75,7 @@ public abstract class Document : IDocument
                 _partitionKey = pkSpan.Length == 0 ? string.Empty : new string(pkSpan);
 
             if (!idMatches)
-                _documentId = idSpan.Length == 0 ? string.Empty : new string(idSpan);
+                _documentId = idSpan.SequenceEqual(pkSpan) ? _partitionKey ?? string.Empty : new string(idSpan);
 
             _idCache = value;
         }
