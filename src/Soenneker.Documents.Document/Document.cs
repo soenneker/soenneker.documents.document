@@ -34,15 +34,10 @@ public abstract class Document : IDocument
             if (string.IsNullOrEmpty(id))
                 return _idCache = pk;
 
-            if (ReferenceEquals(pk, id) || string.Equals(pk, id, StringComparison.Ordinal))
+            if (pk == id)
                 return _idCache = id;
 
-            return _idCache = string.Create(pk.Length + 1 + id.Length, (pk, id), static (dst, state) =>
-            {
-                state.pk.AsSpan().CopyTo(dst);
-                dst[state.pk.Length] = _colon;
-                state.id.AsSpan().CopyTo(dst[(state.pk.Length + 1)..]);
-            });
+            return _idCache = string.Concat(pk, ":", id);
         }
 
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
