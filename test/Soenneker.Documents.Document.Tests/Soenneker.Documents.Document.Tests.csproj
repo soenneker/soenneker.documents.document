@@ -12,7 +12,7 @@
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Soenneker.Utils.String" Version="11.0.3414" />
+        <PackageReference Include="Soenneker.Utils.String" Version="11.0.3417" />
         <PackageReference Include="Soenneker.Tests.Unit" Version="11.0.1524" />
         <PackageReference Include="TUnit" Version="1.95.10" />
     </ItemGroup>
